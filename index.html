@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Biblia de Auditoría de Sistemas — ISO/IEC 27001 e ISO/IEC 27002</title>
+  <meta name="description" content="Consulta rápida para auditores: controles, cláusulas, técnicas de auditoría, evidencias esperadas y riesgos de ISO/IEC 27001 e ISO/IEC 27002.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%232563eb'/><path d='M9 8h9a5 5 0 0 1 5 5v11H14a5 5 0 0 1-5-5z' fill='white'/></svg>">
+  <link rel="stylesheet" href="css/styles.css">
+  <script>
+    (function(){var t=localStorage.getItem('bas-theme');if(!t){t=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'}document.documentElement.dataset.theme=t})();
+  </script>
+</head>
+<body>
+  <a class="skip" href="#main">Saltar al contenido</a>
+
+  <header class="topbar">
+    <div class="topbar__inner">
+      <a class="brand" href="#/inicio" aria-label="Inicio">
+        <span class="brand__logo" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="20" height="20"><path d="M5 4h9a5 5 0 0 1 5 5v11H10a5 5 0 0 1-5-5z" fill="currentColor"/><path d="M9 9h6M9 13h4" stroke="var(--accent)" stroke-width="1.8" stroke-linecap="round"/></svg>
+        </span>
+        <span class="brand__text"><strong>Biblia de Auditoría</strong><small>ISO/IEC 27001 · 27002</small></span>
+      </a>
+
+      <form class="search" id="searchForm" role="search" autocomplete="off">
+        <svg class="search__icon" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="m20 20-4-4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+        <input id="q" type="search" placeholder="Buscar: backup, 5.15, contraseñas, SoA, phishing…" aria-label="Buscar en todo el contenido">
+        <kbd class="search__kbd" aria-hidden="true">/</kbd>
+        <div class="suggest" id="suggest" role="listbox" hidden></div>
+      </form>
+
+      <button class="iconbtn" id="themeBtn" type="button" aria-label="Cambiar tema claro/oscuro" title="Cambiar tema">
+        <svg class="i-sun" viewBox="0 0 24 24" width="18" height="18"><circle cx="12" cy="12" r="4" fill="currentColor"/><g stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></g></svg>
+        <svg class="i-moon" viewBox="0 0 24 24" width="18" height="18"><path d="M20 14.5A8 8 0 0 1 9.5 4 8 8 0 1 0 20 14.5z" fill="currentColor"/></svg>
+      </button>
+    </div>
+    <nav class="tabs" id="tabs" aria-label="Secciones">
+      <a href="#/inicio" data-route="inicio">Inicio</a>
+      <a href="#/controles" data-route="controles">Controles 27002 / Anexo A</a>
+      <a href="#/clausulas" data-route="clausulas">Cláusulas 27001</a>
+      <a href="#/relacion" data-route="relacion">Cómo se complementan</a>
+      <a href="#/tecnicas" data-route="tecnicas">Técnicas</a>
+      <a href="#/checklist" data-route="checklist">Mi checklist <span class="pill" id="ckCount">0</span></a>
+      <a href="#/fuentes" data-route="fuentes">Fuentes</a>
+    </nav>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <div id="view"><div class="loading"><span class="spinner"></span> Cargando base de datos…</div></div>
+  </main>
+
+  <footer class="footer">
+    <p id="legal"></p>
+    <p>Proyecto académico · Datos en <code>/data/*.json</code> · Publicable en GitHub Pages</p>
+  </footer>
+
+  <!-- Base de datos: archivos .js para que funcione con doble clic (file://) y en GitHub Pages -->
+  <script src="data/meta.js"></script>
+  <script src="data/clausulas.js"></script>
+  <script src="data/controles.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
